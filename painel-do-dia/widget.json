@@ -1,0 +1,41 @@
+{
+ "skill": "8c08d1b6.82e3ba38",
+ "harness": "1.1",
+ "name": "Painel do dia",
+ "prompt": "Widget \"Painel do dia\" em português de Portugal. Dados: o ficheiro mais recente com o título painel.txt na pasta do Google Drive 1vygqubhHSpcCASmxpAv0sItgGQNc1YJX (conector Google Drive: search_files e depois read_file_content). O conteúdo é JSON codificado em base64 numa só linha, com tarefas (titulo, curso, prazo, urgencia alta/media/baixa), aulas (data, inicio, fim, curso, uc, local) e prazos (data, o). Mostrar quantas tarefas urgentes há (urgencia alta) e as 2 ou 3 primeiras com o prazo, a próxima aula (data, hora e curso) e o prazo fixo mais próximo. Tocar no widget abre https://claude.ai/artifact/QhLfZenmYZJYDuMvwn37m4. O widget só lê, não escreve nada no Drive.",
+ "look": {
+  "level": 2,
+  "style": "Carimbo urgente",
+  "idea": "Quantas urgências, próxima aula e prazo fixo",
+  "hero": "The urgent count inside a round stamp ring",
+  "archetype": "color-coded list",
+  "palette": "deep red ground, white ink, warm yellow stamp",
+  "type": "default, header 15-17, rows 13 over 13, 15 over 13 in large"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Drive",
+  "tools": [
+   "search_files",
+   "read_file_content"
+  ],
+  "reads": [
+   "read_file_content",
+   "search_files"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  }
+ ]
+}

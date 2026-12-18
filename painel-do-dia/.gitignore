@@ -1,0 +1,8 @@
+# Dados reais do Drive e ficheiros gerados pelo verificador: não vão para o repositório
+replies.json
+preview.json
+index.html
+start.js
+kept/
+*.svg
+.rounds.json
